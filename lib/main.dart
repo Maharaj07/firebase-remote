@@ -55,7 +55,7 @@ Future<void> main() async {
         EasyLocalization(
           supportedLocales: [Locale('ta', ''), Locale('en', '')],
           path: 'assets/translations',
-          fallbackLocale: Locale('ta'),
+          fallbackLocale: Locale('en'),
           child: FlavorConfig.isDevelopment
               ? OverlaySupport.global(child: MyApp())
               : MyApp(),

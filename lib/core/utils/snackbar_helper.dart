@@ -17,6 +17,7 @@ class SnackBarHelper {
         behavior: SnackBarBehavior.floating,
         backgroundColor: backgroundColor,
         duration: duration,
+        showCloseIcon: true,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
         content: Row(
